@@ -1,0 +1,84 @@
+{
+  "validatedAt": "2026-06-07T00:00:00.000Z",
+  "source": "ANAF",
+  "brand": "Wolfpack Digital",
+  "anaf": {
+    "cui": 33986230,
+    "name": "WOLFPACK DIGITAL S.R.L.",
+    "address": "MUNICIPIUL CLUJ-NAPOCA, STR. EMIL ISAC, NR.15, AP.1, JUD. CLUJ",
+    "registrationNumber": "J2015000119126",
+    "phone": "",
+    "fax": "",
+    "postalCode": "400023",
+    "caenCode": "6201",
+    "iban": "",
+    "registrationState": "",
+    "registrationDate": "2015-10-05",
+    "fiscalAuthority": "Direcţia Generală a Finanţelor Publice Cluj",
+    "ownershipForm": "PROPR.PRIVATA-CAPITAL PRIVAT STRAIN",
+    "organizationForm": "PERSOANA JURIDICA",
+    "legalForm": "SOCIETATE COMERCIALĂ CU RĂSPUNDERE LIMITATĂ",
+    "vatRegistered": true,
+    "vatPeriods": [
+      {
+        "start": "2015-10-05",
+        "end": null,
+        "yearStart": "",
+        "message": ""
+      }
+    ],
+    "cashBasisVat": false,
+    "cashBasisVatStart": null,
+    "cashBasisVatEnd": null,
+    "inactive": false,
+    "inactiveSince": null,
+    "reactivatedSince": null,
+    "splitVat": false,
+    "eFacturaRegistered": false,
+    "headquartersAddress": {
+      "street": "Str. Emil Isac",
+      "number": "15",
+      "locality": "Mun. Cluj-Napoca",
+      "county": "CLUJ",
+      "country": "",
+      "postalCode": "400023"
+    },
+    "fiscalAddress": {
+      "street": "",
+      "number": "",
+      "locality": "",
+      "county": "",
+      "country": "",
+      "postalCode": ""
+    },
+    "administrators": [
+      {
+        "name": "MOLDOVAN ADRIAN",
+        "role": "administrator"
+      }
+    ],
+    "authorizedCaenCodes": [
+      "6201",
+      "6202",
+      "6209",
+      "6311",
+      "6399",
+      "7022"
+    ],
+    "onrcStatus": 1048,
+    "onrcStatusLabel": "Funcțiune"
+  },
+  "peviitor": null,
+  "summary": {
+    "company": "WOLFPACK DIGITAL S.R.L.",
+    "cif": "33986230",
+    "active": true,
+    "inactiveSince": null,
+    "reactivatedSince": null,
+    "address": "MUNICIPIUL CLUJ-NAPOCA, STR. EMIL ISAC, NR.15, AP.1, JUD. CLUJ",
+    "registrationNumber": "J2015000119126",
+    "caenCode": "6201",
+    "vatRegistered": true,
+    "eFacturaRegistered": false
+  }
+}
